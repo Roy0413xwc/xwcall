@@ -1,11 +1,5 @@
 ---
-type: knowledge-synthesis
 title: UAV-ISAC 联合设计的求解路径与性能边界：基于 22 篇笔记的跨论文综合
-aliases:
-  - UAV-ISAC 综合
-status: developing
-agreement: mixed
-evidence_count: 22
 source_notes:
   - "[[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]]"
   - "[[02vault/UAV/Real-Time UAV Path and Role-Coordinated Planning Method for Emergency Communications|层次最优控制]]"
@@ -32,8 +26,6 @@ source_notes:
 related:
   - "[[UAV-ISAC 轨迹波束资源联合设计|UAV-ISAC 主题页]]"
   - "[[UAV 机动自由度与 ISAC 权衡边界|机动自由度关系页]]"
-last_updated: 2026-10-13
-evidence_status: note_only
 ---
 
 # UAV-ISAC 联合设计的求解路径与性能边界

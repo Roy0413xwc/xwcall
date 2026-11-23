@@ -5,8 +5,6 @@ aliases:
   - 电子围栏
   - 黑飞检测
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
   - 低空安全

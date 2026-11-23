@@ -4,8 +4,6 @@ aliases:
   - SSNet
   - FAS 信道外推
 tags:
-  - literature-note
-  - reading-note
   - 信道估计
   - 自监督学习
 created: 2026-10-13

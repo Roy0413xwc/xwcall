@@ -4,8 +4,6 @@ aliases:
   - ISAC 波束成形最优结构
   - OBS
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 波束成形
 created: 2026-10-13

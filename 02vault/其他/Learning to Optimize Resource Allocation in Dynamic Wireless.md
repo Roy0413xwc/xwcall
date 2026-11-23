@@ -4,8 +4,6 @@ aliases:
   - 动态环境资源分配学习
   - 空空间持续学习
 tags:
-  - literature-note
-  - reading-note
   - 资源分配
   - 深度学习
   - 持续学习

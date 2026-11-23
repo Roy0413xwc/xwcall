@@ -4,8 +4,6 @@ aliases:
   - MIMO-PASS
   - Pinching Antenna
 tags:
-  - literature-note
-  - reading-note
   - 可重构天线
   - MIMO
 created: 2026-10-13

@@ -4,8 +4,6 @@ aliases:
   - MIMO-AFDM 信道估计
   - EPA-DR
 tags:
-  - literature-note
-  - reading-note
   - 信道估计
   - AFDM
 created: 2026-10-13

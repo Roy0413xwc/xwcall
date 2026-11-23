@@ -4,8 +4,6 @@ aliases:
   - 过参数化 ReLU 理论
   - Neural Isometry
 tags:
-  - literature-note
-  - reading-note
   - 深度学习理论
 created: 2026-10-13
 source: IEEE Transactions on Information Theory, 2025

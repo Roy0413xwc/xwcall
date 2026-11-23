@@ -4,8 +4,6 @@ aliases:
   - ISAC from the Sky
   - MSTD 轨迹设计
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
 created: 2026-10-13

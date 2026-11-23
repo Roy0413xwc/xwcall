@@ -4,8 +4,6 @@ aliases:
   - Mem-DSACM
   - 记忆增强轨迹规划
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - 强化学习
   - 自注意力

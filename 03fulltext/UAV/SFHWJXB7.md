@@ -541,7 +541,11 @@ follows:
 
 = arg min
 β, ˜ve,l
-Ybl − βXl (˜ve,l)2F , (17)
+
+
+Ybl − βXl (˜ve,l)
+
+2F , (17)
 where ˆβ and ˆve,l denote the estimated values of β and ˜ve,l,
 respectively. For given ˜ve,l, the optimal ˆβ is given by
 ˆβ = tr
@@ -609,7 +613,6 @@ Fig. 3: Illustration of the geometrical relationship between ˜ve,l and vel,m.
 ×
 "
 dl,n,1 (˜ve,l) ∂ve,l,1∂v ie,l , . . . , dl,n,M (˜ve,l) ∂ve,l,M∂v ie,l
-#T
 ,
 (22c)
 where dl,n,m (˜ve,l) denotes the m-th element of dl,n (˜ve,l).

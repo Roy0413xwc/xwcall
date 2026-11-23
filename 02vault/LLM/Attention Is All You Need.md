@@ -4,8 +4,6 @@ aliases:
   - Transformer
   - 注意力机制
 tags:
-  - literature-note
-  - reading-note
   - LLM
   - Transformer
 created: 2026-10-13

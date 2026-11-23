@@ -4,8 +4,6 @@ aliases:
   - OptiPMB
   - 3D MOT
 tags:
-  - literature-note
-  - reading-note
   - 目标跟踪
   - 随机有限集
 created: 2026-10-13

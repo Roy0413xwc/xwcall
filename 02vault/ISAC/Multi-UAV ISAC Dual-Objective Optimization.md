@@ -4,8 +4,6 @@ aliases:
   - 多无人机双目标优化
   - Multi-UAV ISAC
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 双目标优化

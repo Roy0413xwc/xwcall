@@ -11,9 +11,7 @@ tags:
   - UAV
   - SCA
   - SDR
-  - trajectory-optimization
   - alternating-optimization
-  - beamforming
   - control-parametrization
   - UAV-enabled-ISAC-system
 year: 2026

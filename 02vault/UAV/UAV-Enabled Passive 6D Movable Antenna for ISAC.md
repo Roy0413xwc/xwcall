@@ -4,8 +4,6 @@ aliases:
   - 6DMA
   - UAV-IRS ISAC
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - IRS

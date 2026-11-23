@@ -4,8 +4,6 @@ aliases:
   - C-HAPPO
   - 多无人机协同 ISAC
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 多智能体强化学习

@@ -2,7 +2,6 @@
 title: "Integrated Sensing and Communications for Low-Altitude Economy: A Deep Reinforcement Learning Approach"
 tags:
   - joint_beamforming_and_trajector_design
-  - Low-altitude_economy
   - ISAC
   - UAV
   - DRL

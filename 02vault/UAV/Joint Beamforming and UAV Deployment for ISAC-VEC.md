@@ -4,8 +4,6 @@ aliases:
   - UAV 部署与波束成形
   - ISAC 增强 VEC
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
   - 边缘计算

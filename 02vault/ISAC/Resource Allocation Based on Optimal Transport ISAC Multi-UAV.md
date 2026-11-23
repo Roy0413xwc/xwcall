@@ -4,8 +4,6 @@ aliases:
   - AIBOT
   - 最优传输资源分配
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
 created: 2026-10-13

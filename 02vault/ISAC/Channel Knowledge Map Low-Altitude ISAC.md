@@ -4,8 +4,6 @@ aliases:
   - CKM 低空 ISAC
   - 空中走廊规划
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 网络规划

@@ -4,11 +4,8 @@ aliases:
   - UAV 大规模 MIMO ISAC
   - 雷达探测误差
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
-  - massive-MIMO
 created: 2026-10-13
 source: IEEE Transactions on Communications, 2025
 author: Yaxi Liu, Wencan Mao, Boxin He, Wei Huangfu, Tianyao Huang, Haijun Zhang, Keping Long

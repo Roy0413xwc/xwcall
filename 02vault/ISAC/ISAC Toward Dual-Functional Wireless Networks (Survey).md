@@ -4,8 +4,6 @@ aliases:
   - ISAC 综述
   - Dual-functional 6G
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 综述
 created: 2026-10-13

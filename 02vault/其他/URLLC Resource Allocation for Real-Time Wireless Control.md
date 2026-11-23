@@ -4,8 +4,6 @@ aliases:
   - URLLC 控制协同设计
   - 实时无线控制资源分配
 tags:
-  - literature-note
-  - reading-note
   - URLLC
   - 无线控制
   - 资源分配

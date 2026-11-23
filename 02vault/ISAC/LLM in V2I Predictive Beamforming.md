@@ -4,8 +4,6 @@ aliases:
   - LLM 近场预测波束成形
   - LNN 波束预测
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 近场通信
   - LLM

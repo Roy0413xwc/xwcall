@@ -4,11 +4,8 @@ aliases:
   - 协作 ISAC 低空经济
   - Cooperative ISAC LAE
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
-  - low-altitude-economy
   - tensor
 created: 2026-10-13
 source: IEEE Transactions on Wireless Communications, 2025

@@ -4,8 +4,6 @@ aliases:
   - U2U 波束跟踪
   - 抖动补偿
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 波束跟踪

@@ -4,8 +4,6 @@ aliases:
   - UWB 空地信道
   - AG propagation
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - channel-model
 created: 2026-10-13

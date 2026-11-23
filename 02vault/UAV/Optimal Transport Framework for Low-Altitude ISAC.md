@@ -4,8 +4,6 @@ aliases:
   - 最优传输低空网络
   - 双功能低空 ISAC
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
   - 资源分配

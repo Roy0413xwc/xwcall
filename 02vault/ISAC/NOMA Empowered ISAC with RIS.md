@@ -4,8 +4,6 @@ aliases:
   - NOMA-ISAC
   - RIS NOMA ISAC
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - NOMA
   - RIS

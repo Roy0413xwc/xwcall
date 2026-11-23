@@ -4,8 +4,6 @@ aliases:
   - WDMoE
   - 无线分布式 MoE
 tags:
-  - literature-note
-  - reading-note
   - LLM
   - 边缘智能
 created: 2026-10-13

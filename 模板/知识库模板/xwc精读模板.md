@@ -3,8 +3,6 @@ title: "{{title}}"
 aliases:
   - 
 tags:
-  - literature-note
-  - reading-note
   - 
 created:
   "{ date }":

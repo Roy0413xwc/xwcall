@@ -4,8 +4,6 @@ aliases:
   - PASS 可捏合天线
   - 天线位置与辐射功率优化
 tags:
-  - literature-note
-  - reading-note
   - 可重构天线
   - PASS
   - 能效优化

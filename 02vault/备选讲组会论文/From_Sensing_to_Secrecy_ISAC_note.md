@@ -4,7 +4,6 @@ priority: 中
 status: 待读
 tags:
   - ISAC
-  - Massive-MIMO
   - 物理层安全
 title: "From Sensing to Secrecy: Active Eavesdropper Localization in Massive MIMO ISAC"
 ---

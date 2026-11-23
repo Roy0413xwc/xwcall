@@ -4,8 +4,6 @@ aliases:
   - ISAC 反无人机
   - Anti-UAV
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 低空安全

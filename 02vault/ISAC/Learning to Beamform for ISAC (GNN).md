@@ -4,8 +4,6 @@ aliases:
   - GNN 波束成形
   - 学习式 ISAC 资源分配
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 图神经网络
   - 波束成形

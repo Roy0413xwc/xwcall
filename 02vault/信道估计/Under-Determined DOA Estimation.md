@@ -4,8 +4,6 @@ aliases:
   - 欠定 DOA 估计
   - 高阶统计量
 tags:
-  - literature-note
-  - reading-note
   - DOA 估计
   - 阵列信号处理
 created: 2026-10-13

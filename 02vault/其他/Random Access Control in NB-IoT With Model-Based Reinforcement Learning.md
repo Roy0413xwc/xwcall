@@ -2,8 +2,6 @@
 title: "Random Access Control in NB-IoT With Model-Based Reinforcement Learning"
 aliases: ["NB-IoT 模型驱动强化学习随机接入控制"]
 tags:
-  - literature-note
-  - reading-note
   - NB-IoT
   - MBRL
 created: "2026-10-13"

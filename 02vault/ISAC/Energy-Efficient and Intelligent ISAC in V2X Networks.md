@@ -4,8 +4,6 @@ aliases:
   - SNN-DRL ISAC
   - V2X 通感一体化
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - DRL
 created: 2026-10-13

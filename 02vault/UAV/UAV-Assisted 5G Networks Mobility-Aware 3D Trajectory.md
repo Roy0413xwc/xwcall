@@ -4,8 +4,6 @@ aliases:
   - UAV 5G 移动感知
   - 稀疏二阶预测
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - 轨迹优化
 created: 2026-10-13

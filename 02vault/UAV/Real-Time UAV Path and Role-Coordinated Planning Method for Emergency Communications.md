@@ -4,8 +4,6 @@ aliases:
   - HOC-UADC
   - 无人机应急通信路径规划
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
 created: 2026-10-13

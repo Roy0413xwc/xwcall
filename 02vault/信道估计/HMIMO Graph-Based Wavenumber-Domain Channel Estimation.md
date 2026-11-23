@@ -4,8 +4,6 @@ aliases:
   - HMIMO 信道估计
   - 波数域方法
 tags:
-  - literature-note
-  - reading-note
   - 信道估计
   - HMIMO
   - 压缩感知

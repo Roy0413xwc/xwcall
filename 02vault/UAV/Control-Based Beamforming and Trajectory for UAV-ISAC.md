@@ -4,8 +4,6 @@ aliases:
   - 控制导向 UAV-ISAC
   - 3-DoF / 6-DoF 动力学
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
   - 控制理论

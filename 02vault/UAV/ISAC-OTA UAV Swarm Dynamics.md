@@ -4,8 +4,6 @@ aliases:
   - ISAC-OTA
   - 空中计算控制
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - Over-the-Air

@@ -4,12 +4,9 @@ aliases:
   - 近场安全 UAV ISAC
   - Near-Field Secure UAV
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - near-field
-  - physical-layer-security
 created: 2026-10-13
 source: IEEE Journal on Selected Areas in Communications, 2025
 author: Jingjing Zhao, Songtao Xue, Kaiquan Cai, Xidong Mu, Yuanwei Liu, Yanbo Zhu

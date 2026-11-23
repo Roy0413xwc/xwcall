@@ -4,8 +4,6 @@ aliases:
   - STAR-IRS SCMA ISAC
   - 元深度强化学习资源分配
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - STAR-IRS
   - 太赫兹

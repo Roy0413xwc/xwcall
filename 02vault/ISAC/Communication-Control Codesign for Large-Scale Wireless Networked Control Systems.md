@@ -4,8 +4,6 @@ aliases:
   - WNCS 通控协同设计
   - GCA-DRL
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - WNCS
   - DRL

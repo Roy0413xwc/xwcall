@@ -4,8 +4,6 @@ aliases:
   - LAWN 预测控制
   - MPC FBL 联合设计
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - 预测控制
   - URLLC

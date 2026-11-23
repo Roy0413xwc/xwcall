@@ -4,8 +4,6 @@ aliases:
   - 深度展开 ISAC 收发机
   - Deep Unfolding
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 深度展开
   - 波形设计

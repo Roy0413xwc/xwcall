@@ -4,8 +4,6 @@ aliases:
   - 情境感知混合感知
   - 按需感知
 tags:
-  - literature-note
-  - reading-note
   - UAV
   - ISAC
   - 位置控制

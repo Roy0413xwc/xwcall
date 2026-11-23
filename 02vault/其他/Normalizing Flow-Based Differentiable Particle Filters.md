@@ -4,8 +4,6 @@ aliases:
   - 归一化流粒子滤波
   - Differentiable PF
 tags:
-  - literature-note
-  - reading-note
   - 状态估计
   - 粒子滤波
 created: 2026-10-13

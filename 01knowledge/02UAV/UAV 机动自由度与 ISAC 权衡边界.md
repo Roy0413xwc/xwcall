@@ -1,14 +1,5 @@
 ---
-type: knowledge-relation
 title: UAV 机动自由度扩展 → ISAC 通信-感知权衡边界改善
-aliases:
-  - UAV 机动性与 ISAC 权衡
-subject: UAV 机动自由度（位置、朝向、6D 姿态）
-relation: improves
-object: ISAC 通信-感知权衡边界（Pareto frontier）
-agreement: mixed
-status: developing
-evidence_count: 5
 source_notes:
   - "[[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]]"
   - "[[02vault/UAV/UAV-Enabled Passive 6D Movable Antenna for ISAC|UAV 6DMA ISAC]]"
@@ -18,7 +9,9 @@ source_notes:
 related:
   - "[[UAV-ISAC 轨迹波束资源联合设计|UAV-ISAC 主题页]]"
 last_updated: 2026-10-13
-evidence_status: note_only
+tags:
+  - UAV
+  - ISAC
 ---
 
 # UAV 机动自由度扩展 → ISAC 通信-感知权衡边界改善

@@ -4,8 +4,6 @@ aliases:
   - 公平性资源分配
   - 网络化 ISAC 干扰管理
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - UAV
   - 资源分配

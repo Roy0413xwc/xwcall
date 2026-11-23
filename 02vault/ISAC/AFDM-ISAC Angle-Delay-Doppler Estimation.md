@@ -4,8 +4,6 @@ aliases:
   - AFDM-ISAC
   - CP 分解估计
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - AFDM
   - 参数估计

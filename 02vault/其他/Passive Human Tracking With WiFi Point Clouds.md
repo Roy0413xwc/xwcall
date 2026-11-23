@@ -4,8 +4,6 @@ aliases:
   - WiDFS2.0
   - WiFi 被动人体跟踪
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - WiFi 感知
   - 人体跟踪

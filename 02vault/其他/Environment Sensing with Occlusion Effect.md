@@ -4,8 +4,6 @@ aliases:
   - GAMP-MVSVR
   - 多视角环境感知
 tags:
-  - literature-note
-  - reading-note
   - 环境感知
   - 压缩感知
 created: 2026-10-13

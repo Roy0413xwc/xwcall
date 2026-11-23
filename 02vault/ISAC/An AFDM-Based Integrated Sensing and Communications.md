@@ -4,8 +4,6 @@ aliases:
   - AFDM-ISAC
   - AFDM 通感一体化
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - AFDM
   - waveform

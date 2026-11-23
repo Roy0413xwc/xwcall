@@ -4,8 +4,6 @@ aliases:
   - SeCo4
   - 通感算协同设计
 tags:
-  - literature-note
-  - reading-note
   - ISAC
   - 工业物联网
   - 云雾自动化
