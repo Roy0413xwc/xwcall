@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "日记/2026-11-23上班篇.md",
+                "file": "日记/2026-11-24.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-23上班篇"
+              "title": "2026-11-24"
             }
           }
         ]
@@ -119,7 +119,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "日记/2026-11-23上班篇.md",
+                "file": "日记/2026-11-24.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -256,14 +256,15 @@
   },
   "active": "57b1387bc50d09d3",
   "lastOpenFiles": [
+    "日记/2026-11-23上班篇.md",
+    "日记/2026-11-24.md",
     "面试及工作/华为机考python版本.md",
     "面试及工作/第5天：操作系统、AI部署和模型生态.md",
     "面试及工作/华为机考线性代数选择题.md",
     "面试及工作/面试0--自己想的.md",
     "面试及工作/面试3--微调、LoRA、强化学习、RLHF-DPO-GRPO.md",
     "面试及工作/面试2--RAG、Embedding、向量数据库、评估.md",
-    "日记/2026-11-23上班篇.md",
-    "Pasted image 20261123153702.png",
+    "论文图片附件/Pasted image 20261123153702.png",
     "面试及工作/2026年11月职业规划.md",
     "面试及工作/面试1--大模型训练、Transformer、预训练与后训练.md",
     "面试及工作/选择题深度学习.md",
@@ -282,7 +283,6 @@
     "面试及工作/选择题机器学习基础.md",
     "面试及工作/选择题大模型.md",
     "面试及工作/面试--Hello Agent开源项目学习.md",
-    "07_AI_prompt/codex目录prompt.md",
     "组会记录",
     "未命名.base",
     "论文图片附件/Pasted image 20261121120604.png",
