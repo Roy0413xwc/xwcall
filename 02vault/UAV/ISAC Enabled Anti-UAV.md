@@ -321,7 +321,7 @@ IEEE Transactions on Wireless Communications｜DOI: 10.1109/twc.2026.3707705
 相关论文：
 
 - [[02vault/UAV/Curriculum-Guided Heterogeneous Multi-Agent ISAC|C-HAPPO 协同 ISAC]] — 同属多 UAV 协同 ISAC，该文用 MARL，本文用鲁棒优化
-- [[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]] — 本方向的纲领性综述
+- [[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]] — 本方向的纲领性综述
 
 ---
 

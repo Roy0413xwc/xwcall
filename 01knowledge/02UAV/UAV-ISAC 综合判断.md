@@ -20,7 +20,7 @@ source_notes:
   - "[[02vault/ISAC/AFDM-ISAC Angle-Delay-Doppler Estimation|AFDM-ISAC 估计]]"
   - "[[02vault/ISAC/NOMA Empowered ISAC with RIS|NOMA-ISAC RIS]]"
   - "[[02vault/ISAC/Energy-Efficient and Intelligent ISAC in V2X Networks|SNN-DRL ISAC V2X]]"
-  - "[[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]]"
+  - "[[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]]"
   - "[[02vault/信道估计/HMIMO Graph-Based Wavenumber-Domain Channel Estimation|HMIMO 信道估计]]"
   - "[[02vault/信道估计/Under-Determined DOA Estimation|欠定 DOA]]"
 related:

@@ -334,7 +334,7 @@ IEEE Transactions on Communications｜DOI: 10.1109/tcomm.2026.3698854
 
 - [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]] — 同属 UAV-ISAC，该文为单 UAV 优化方法，本文为多 UAV 异构 MARL
 - [[Integrated Sensing and Communications for Low-Altitude Economy A Deep Reinforcement Learning Approach|DeepLSC 低空经济]] — 同为低空 ISAC + DRL，该文为单决策体 MDP，本文为异构多智能体
-- [[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]] — 本方向的纲领性综述
+- [[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]] — 本方向的纲领性综述
 
 ---
 

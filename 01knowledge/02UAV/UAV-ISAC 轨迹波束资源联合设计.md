@@ -23,7 +23,7 @@ source_notes:
   - "[[02vault/ISAC/Resource Allocation Based on Optimal Transport ISAC Multi-UAV|AIBOT 资源分配]]"
   - "[[02vault/ISAC/AFDM-ISAC Angle-Delay-Doppler Estimation|AFDM-ISAC 估计]]"
   - "[[02vault/ISAC/Channel Knowledge Map Low-Altitude ISAC|CKM 低空规划]]"
-  - "[[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]]"
+  - "[[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]]"
 - "[[02vault/UAV/ISAC Enabled Anti-UAV|ISAC 反无人机]]"
   - "[[02vault/UAV/Memory-Enhanced Dynamic Self-Attention Trajectory Planning|Mem-DSACM]]"
   - "[[02vault/ISAC/Multi-UAV ISAC Dual-Objective Optimization|双目标 ISAC]]"
@@ -77,7 +77,7 @@ evidence_status: "mixed"
 
 本 Vault 现有 16 篇相关精读笔记，覆盖了 UAV-ISAC 的主要问题分支。综合来看：
 
-**第一，通信与感知的权衡是结构性的，而非参数可调的表面冲突。** ISAC 综述（[[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]]）指出该权衡存在于三个层次：信息论极限、物理层性能、跨层设计。具体到 UAV 场景，多数工作（如 [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]]、[[02vault/ISAC/Optimal ISAC Beamforming Structure|Optimal ISAC Beamforming Structure]]）都采用「归一化加权和」或「约束一侧、优化另一侧」的建模方式，这本身印证了二者不可兼得的本质。
+**第一，通信与感知的权衡是结构性的，而非参数可调的表面冲突。** ISAC 综述（[[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]]）指出该权衡存在于三个层次：信息论极限、物理层性能、跨层设计。具体到 UAV 场景，多数工作（如 [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]]、[[02vault/ISAC/Optimal ISAC Beamforming Structure|Optimal ISAC Beamforming Structure]]）都采用「归一化加权和」或「约束一侧、优化另一侧」的建模方式，这本身印证了二者不可兼得的本质。
 
 **第二，UAV 的机动性是被普遍利用的新增自由度，但其刻画深度不一。** 从早期的 3D 轨迹优化（[[02vault/UAV/UAV-Assisted 5G Networks Mobility-Aware 3D Trajectory|UAV 5G 移动感知]]），到把朝向也纳入优化的六维可动天线（[[02vault/UAV/UAV-Enabled Passive 6D Movable Antenna for ISAC|UAV 6DMA ISAC]]），UAV 的可控维度在扩展。值得注意的是，多数工作只优化位置，把「朝向/姿态」作为优化变量的工作仍属少数。
 
@@ -108,7 +108,7 @@ evidence_status: "mixed"
 
 **证据基础：**
 
-- [[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]] — 系统分析了信息论、物理层、跨层三个层次的 S&C 权衡
+- [[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]] — 系统分析了信息论、物理层、跨层三个层次的 S&C 权衡
 - [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]] — 用归一化加权和统一度量通信数据量与感知 CRB
 - [[02vault/ISAC/Optimal ISAC Beamforming Structure|波束最优结构]] — 在 sum rate 与 CRLB 之间做平衡设计
 

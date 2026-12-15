@@ -337,7 +337,7 @@ ISWCS 2022｜DOI: 10.1109/ISWCS56560.2022.9940346
 相关论文：
 
 - [[02vault/ISAC/AFDM-ISAC Angle-Delay-Doppler Estimation|AFDM-ISAC 估计]] — 同波形族，用张量 CP 分解做角度-时延-多普勒估计，本文仅距离-速度
-- [[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]] — 提供一体化波形设计的整体分类与权衡框架
+- [[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]] — 提供一体化波形设计的整体分类与权衡框架
 - [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]] — 同为 ISAC，但该文优化轨迹，本文设计波形
 
 ---

@@ -325,7 +325,7 @@ IEEE Transactions on Wireless Communications｜DOI: 10.1109/twc.2025.3641375
 相关论文：
 
 - [[02vault/UAV/ISAC from the Sky UAV Trajectory Design|ISAC from the Sky]] — 同属 UAV-ISAC 权衡，该文用归一化加权和，本文批评该方法并改用双目标
-- [[02vault/ISAC/ISAC Toward Dual-Functional Wireless Networks (Survey)|ISAC 综述]] — 本方向的纲领性综述
+- [[Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记|ISAC 综述]] — 本方向的纲领性综述
 
 ---
 
