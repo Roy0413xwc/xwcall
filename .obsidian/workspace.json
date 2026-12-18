@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01knowledge/04车联网/开题报告需要学习的东西.md",
+                "file": "01knowledge/04车联网/车联网概念笔记开题报告.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "开题报告需要学习的东西"
+              "title": "车联网概念笔记开题报告"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "2026-12-16"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -163,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "日记/2026-12-16.md",
+                "file": "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -268,14 +267,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "66b33705a99b8a7b",
+  "active": "57b1387bc50d09d3",
   "lastOpenFiles": [
+    "01knowledge/04车联网/车联网概念笔记开题报告.md",
+    "01knowledge/04车联网/开题报告需要学习的东西.md",
+    "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
     "日记/2026-12-14.md",
     "日记/2026-12-16.md",
     "Pasted image 20261215144428.png",
     "Pasted image 20261215132311.png",
-    "01knowledge/04车联网/开题报告需要学习的东西.md",
-    "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
     "日记/2026-12-05.md",
     "日记/2026-12-04.md",
     "日记/2026-12-03.md",
@@ -300,7 +300,6 @@
     "日记/2026-12-08.md",
     "Pasted image 20261201163521.png",
     "Pasted image 20261201155131.png",
-    "01knowledge/04车联网/车联网概念笔记开题报告.md",
     "论文图片附件/Pasted image 20261123153702.png",
     "组会记录",
     "未命名.base",
