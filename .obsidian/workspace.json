@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
+                "file": "日记/2026-12-20.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记"
+              "title": "2026-12-20"
             }
           },
           {
@@ -146,7 +146,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 349.5
+    "width": 349.5,
+    "collapsed": true
   },
   "right": {
     "id": "b576cc4288effc9a",
@@ -162,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
+                "file": "日记/2026-12-20.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -249,7 +250,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 448.5
+    "width": 448.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -269,9 +271,10 @@
   },
   "active": "57b1387bc50d09d3",
   "lastOpenFiles": [
+    "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
+    "日记/2026-12-20.md",
     "01knowledge/04车联网/车联网概念笔记开题报告.md",
     "01knowledge/04车联网/开题报告需要学习的东西.md",
-    "02vault/ISAC/Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond笔记.md",
     "日记/2026-12-14.md",
     "日记/2026-12-16.md",
     "Pasted image 20261215144428.png",
@@ -297,7 +300,6 @@
     "日记/2026-10-18.md",
     "日记/2026-11-02.md",
     "Pasted image 20261212113947.png",
-    "日记/2026-12-08.md",
     "Pasted image 20261201163521.png",
     "Pasted image 20261201155131.png",
     "论文图片附件/Pasted image 20261123153702.png",
