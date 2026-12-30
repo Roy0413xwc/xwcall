@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "日记/2026-12-29.md",
+                "file": "日记/2026-12-30.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,16 +21,16 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-29"
+              "title": "2026-12-30"
             }
           },
           {
-            "id": "4d5f5dd913d2bc26",
+            "id": "3e3b4c7c3d5519ce",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01knowledge/04车联网/车联网概念笔记开题报告.md",
+                "file": "日记/2026-12-28.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "车联网概念笔记开题报告"
+              "title": "2026-12-28"
             }
           }
         ]
@@ -140,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "日记/2026-12-29.md",
+                "file": "日记/2026-12-30.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -247,8 +247,9 @@
   },
   "active": "57b1387bc50d09d3",
   "lastOpenFiles": [
-    "日记/2026-12-28.md",
     "日记/2026-12-29.md",
+    "日记/2026-12-30.md",
+    "日记/2026-12-28.md",
     "日记/2026-12-12.md",
     "日记/2026-12-14.md",
     "日记/2026-12-16.md",
@@ -274,7 +275,6 @@
     "日记/2026-11-23.md",
     "日记/2026-11-24.md",
     "日记/2026-11-17.md",
-    "日记/2026-10-12.md",
     "Pasted image 20261212113947.png",
     "Pasted image 20261201163521.png",
     "Pasted image 20261201155131.png",
